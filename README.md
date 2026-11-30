@@ -6,7 +6,7 @@
   <h3 align="center">yProv4ML Hydra Plugin</h3>
 
   <p align="center">
-     A [Hydra](https://hydra.cc/) plugin that provides automatic provenance tracking for machine learning experiments using [yProv4ML](https://github.com/HPCI-Lab/yProv4ML). 
+     A ![Hydra](https://hydra.cc/) plugin that provides automatic provenance tracking for machine learning experiments using ![yProv4ML](https://github.com/HPCI-Lab/yProv4ML). 
     <br />
     <br />
     <a href="https://github.com/HPCI-Lab/hydra-yprov4ml/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
