@@ -1,0 +1,16 @@
+defaults:
+  - /hydra/callbacks: [yprov4ml]
+  - _self_
+
+
+seed: 42
+model:
+  name: resnet18
+  dropout: 0.2
+training:
+  lr: 3e-4
+  epochs: 4
+
+hydra:
+  runtime:
+    output_dir: outputs/${now:%Y-%m-%d}/${now:%H-%M-%S}

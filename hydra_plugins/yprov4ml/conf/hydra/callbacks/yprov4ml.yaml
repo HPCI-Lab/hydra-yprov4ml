@@ -1,0 +1,13 @@
+# @package _global_
+hydra:
+  callbacks:
+    yprov4ml:
+      _target_: hydra_plugins.yprov4ml.callback.yProv4MLCallback
+      experiment_name: ${hydra.job.name}
+      prov_dir: ${hydra.runtime.output_dir}
+      create_graph: true
+      create_svg: true
+      create_card: true
+      log_config_params: true
+      param_prefix: cfg
+      log_system_metrics_on_end: true
